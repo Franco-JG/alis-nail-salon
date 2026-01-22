@@ -12,6 +12,61 @@
   --font-mono: var(--font-geist-mono);
 }
 
+@theme {
+  --color-brand-1: #FEEAC9; /* rgb(254, 234, 201) */
+  --color-brand-2: #FFCDC9; /* rgb(255, 205, 201) */
+  --color-brand-3: #FDACAC; /* rgb(253, 172, 172) */
+  --color-brand-4: #FD7979; /* rgb(253, 121, 121) */
+  --color-brand-5: #FB4C4C; /* rgb(251, 76, 76) */}
+
+@layer utilities {
+  .out-line {
+    @apply outline-1 outline-red-600;
+  }
+
+  .book {
+    @apply bg-brand-4 rounded-3xl shadow-lg hover:shadow-brand-4/30 hover:bg-brand-4/90 transition-all;
+  }
+
+  .font-yellowtail {
+    font-family: var(--font-yellowtail);
+  }
+
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* *:not(svg *) {
+  outline: 1px solid red;
+} */
+
+/* @theme {
+  --color-brand-0: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-0));
+  --color-brand-100: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-100));
+  --color-brand-200: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-200));
+  --color-brand-300: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-300));
+  --color-brand-400: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-400));
+  --color-brand-500: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-500));
+  --color-brand-600: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-600));
+  --color-brand-700: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-700));
+  --color-brand-800: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-800));
+  --color-brand-900: hsl(var(--brand-hue), var(--brand-saturation), var(--brand-lightness-900));
+} */
+
+/* @theme {
+  --color-brand-0: #FFF;
+  --color-brand-100: #FFF9F9;
+  --color-brand-200: #FFF4F3;
+  --color-brand-300: #FFEEED;
+  --color-brand-400: #FFE9E7;
+  --color-brand-500: #FFE3E1;
+  --color-brand-600: #FFDEDB;
+  --color-brand-700: #FFD8D5;
+  --color-brand-800: #FFD3CF;
+--color-brand-900: #FFCDC9;
+
+} */
+
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
