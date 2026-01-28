@@ -10,14 +10,18 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-alis: var(--font-yellowtail);
 }
 
 @theme {
   --color-brand-1: #FEEAC9; /* rgb(254, 234, 201) */
   --color-brand-2: #FFCDC9; /* rgb(255, 205, 201) */
   --color-brand-3: #FDACAC; /* rgb(253, 172, 172) */
-  --color-brand-4: #FD7979; /* rgb(253, 121, 121) */
-  --color-brand-5: #FB4C4C; /* rgb(251, 76, 76) */}
+  --color-brand-4: #FD7979; /* rgb(253, 121, 121) #FD7979*/
+  --color-brand-5: #FB4C4C; /* rgb(251, 76, 76) */
+  --color-brand-dark-1: #3a2e2d;
+  --color-brand-dark-2: #2a1d1c;
+}
 
 @layer utilities {
   .out-line {
@@ -27,11 +31,6 @@
   .book {
     @apply bg-brand-4 rounded-3xl shadow-lg hover:shadow-brand-4/30 hover:bg-brand-4/90 transition-all;
   }
-
-  .font-yellowtail {
-    font-family: var(--font-yellowtail);
-  }
-
 }
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -78,4 +77,19 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Custom scrollbar to match theme */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: white; 
+}
+::-webkit-scrollbar-thumb {
+    background: var(--color-brand-2); 
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-brand-4); 
 }
