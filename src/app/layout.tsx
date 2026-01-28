@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Yellowtail } from "next/font/google";
 import "./globals.css";
-import { Navbar } from "@/Navbar";
+import { Footer, Navbar } from "@/components";
 import ScreenSize from "@/ScreenSize";
 
 export const metadata: Metadata = {
@@ -27,13 +27,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="scroll-smooth">
       <body
-        className={`${jakarta.className} ${yellowtail.variable} antialiased flex flex-col min-h-screen`}
+        className={`${jakarta.className} ${yellowtail.variable} antialiased flex flex-col min-h-screen `}
       >
         {/* <ScreenSize /> */}
         <Navbar />
         {children}
+        <Footer />
       </body>
     </html>
   );
