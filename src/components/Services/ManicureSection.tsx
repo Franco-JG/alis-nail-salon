@@ -11,7 +11,7 @@ export const ManicureSection = () => {
       price: '$30',
       features: ['Shape & Buff', 'Cuticle Care', 'Hand Massage', 'Regular Polish'],
       buttonText: 'Book Classic',
-      isPopular: false,
+      isFeatured: false,
     },
     {
       title: 'Gel Manicure',
@@ -19,7 +19,7 @@ export const ManicureSection = () => {
       price: '$45',
       features: ['Dry Manicure Prep', 'LED Curing', 'Instant Dry', '2+ Weeks Wear'],
       buttonText: 'Book Gel',
-      isPopular: true,
+      isFeatured: true,
     },
     {
       title: 'Acrylic Full Set',
@@ -27,7 +27,7 @@ export const ManicureSection = () => {
       price: '$65',
       features: ['Tip Extension', 'Custom Shape', 'Durable Finish', 'Gel Top Coat'],
       buttonText: 'Book Acrylic',
-      isPopular: false,
+      isFeatured: false,
     }
   ]
 

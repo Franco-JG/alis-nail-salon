@@ -7,19 +7,19 @@ interface Props {
   price: string,
   features: string[],
   buttonText: string,
-  isPopular: boolean,
+  isFeatured: boolean,
 }
 
 
 
-export const ManicureItem = ( { title, description, price, features, buttonText, isPopular }:Props) => {
+export const ManicureItem = ( { title, description, price, features, buttonText, isFeatured }:Props) => {
   return (
     <div className={`
-      ${isPopular ? 'border-brand-4 shadow-lg' : 'border-brand-4/30'}
+      ${isFeatured ? 'border-brand-4 shadow-lg' : 'border-brand-4/30'}
        hover:border-brand-4 bg-white dark:bg-brand-dark-2 dark:border-brand-dark-1 
       relative flex flex-col gap-6 rounded-2xl border p-6 hover:shadow-lg hover:-translate-y-1 transition-transform
       `}>
-      {isPopular && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-4 px-3 py-1 rounded-full text-xs font-bold">MOST POPULAR</div>)}
+      {isFeatured && (<div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-4 px-3 py-1 rounded-full text-xs font-bold">MOST POPULAR</div>)}
       <div className="flex justify-between items-start">
         <div>
           <h3 className="text-xl font-bold text-text-main dark:text-white">{title}</h3>

@@ -13,4 +13,5 @@ export { Sidebar } from './Services/Sidebar';
 export { ManicureSection } from './Services/ManicureSection';
 export { ManicureItem } from './Services/ManicureItem';
 export { PedicureSection } from './Services/PedicureSection';
+export { PedicureItem } from './Services/PedicureItem';
 export { Addons } from './Services/Addons';
