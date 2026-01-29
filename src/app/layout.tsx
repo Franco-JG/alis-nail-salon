@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Yellowtail } from "next/font/google";
 import "./globals.css";
-import { Footer, Navbar } from "@/components";
-import ScreenSize from "@/ScreenSize";
+import { Navbar } from "@/components";
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -21,20 +21,15 @@ const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",     // Opcional: para usar como variable CSS
 });
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children, }: Readonly<{children: React.ReactNode;}>) {
+
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`${jakarta.className} ${yellowtail.variable} antialiased flex flex-col min-h-screen `}
+        className={`${jakarta.className} ${yellowtail.variable} antialiased flex flex-col min-h-screen`}
       >
-        {/* <ScreenSize /> */}
         <Navbar />
         {children}
-        <Footer />
       </body>
     </html>
   );

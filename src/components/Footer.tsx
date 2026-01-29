@@ -14,16 +14,15 @@ export const Footer = () => {
                                 Alis
                             </span>
                         </div>
-                        <p className="text-gray-500 dark:text-gray-400 text-sm">Elevating natural beauty through precision,
-                            hygiene, and art.</p>
+                        <p className="text-gray-500 dark:text-gray-400 text-sm">Premium nail care services in a relaxing and sanitary environment. We use only high-quality products to ensure the best results.</p>
                         <div className="flex gap-4 pt-2">
                             <a className="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/10 flex items-center justify-center text-black dark:text-white hover:bg-brand-4 hover:text-white transition-colors"
-                                href="#">
+                                href="https://www.instagram.com/">
                                 {/* <!-- Instagram-like icon placeholder --> */}
                                 <InstagramIcon />
                             </a>
                             <a className="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/10 flex items-center justify-center text-black dark:text-white hover:bg-brand-4 hover:text-white  transition-colors"
-                                href="#">
+                                href="https://www.facebook.com/profile.php">
                                 {/* <!-- Facebook-like icon placeholder --> */}
                                 <FacebookIcon className="fill-black hover:fill-white dark:fill-white" strokeWidth={0} />
                             </a>
@@ -34,9 +33,8 @@ export const Footer = () => {
                         <h4 className="text-black dark:text-white font-bold text-lg">Quick Links</h4>
                         <ul className="space-y-2 text-sm text-gray-500 dark:text-gray-400">
                             <li><Link className="hover:text-brand-4 transition-colors" href="/">Home</Link></li>
-                            <li><Link className="hover:text-brand-4 transition-colors" href="/services">Services Menu</Link></li>
+                            <li><Link className="hover:text-brand-4 transition-colors" href="/services">Services</Link></li>
                             <li><Link className="hover:text-brand-4 transition-colors" href="/book">Book Online</Link></li>
-                            <li><a className="hover:text-brand-4 transition-colors" href="#hero">Gift Cards</a></li>
                         </ul>
                     </div>
                     {/* <!-- Hours --> */}
@@ -71,8 +69,8 @@ export const Footer = () => {
                     className="border-t border-gray-100 dark:border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-400">
                     <p>© {new Date().getFullYear()} Alis Nail Salon. All rights reserved.</p>
                     <div className="flex gap-6">
-                        <a className="hover:text-primary" href="#">Privacy Policy</a>
-                        <a className="hover:text-primary" href="#">Terms of Service</a>
+                        <a className="hover:text-primary" href="/privacy-policy">Privacy Policy</a>
+                        <a className="hover:text-primary" href="/terms-of-service">Terms of Service</a>
                     </div>
                 </div>
             </div>
