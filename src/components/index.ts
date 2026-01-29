@@ -15,3 +15,7 @@ export { ManicureItem } from './Services/ManicureItem';
 export { PedicureSection } from './Services/PedicureSection';
 export { PedicureItem } from './Services/PedicureItem';
 export { Addons } from './Services/Addons';
+
+export { RelatedSection } from './Book/RelatedSection';
+export { DetailsSection } from './Book/DetailsSection';
+export { FavButton } from './Book/FavButton';
