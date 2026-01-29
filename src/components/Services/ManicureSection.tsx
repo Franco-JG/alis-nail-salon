@@ -34,7 +34,7 @@ export const ManicureSection = () => {
   return (
     <>
       {/* <!-- Manicure Section --> */}
-      <section className="scroll-mt-28" id="manicure">
+      <section className="scroll-mt-28 dark:bg-black" id="manicure">
         <div className="flex items-center justify-between mb-8">
           <div>
             <h2 className="text-3xl font-bold text-text-main dark:text-white tracking-tight">Manicure Services</h2>

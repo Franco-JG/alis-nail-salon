@@ -12,9 +12,9 @@ export const PedicureItem = ({ title, description, price, isFeatured }: Props) =
       <div className="flex-1">
         <div className="flex items-center gap-3 mb-1">
           <h3 className="text-lg font-bold text-text-main dark:text-white">{title}</h3>
-          {isFeatured && <span className="bg-brand-4 text-xs font-bold px-2 py-0.5 rounded-full uppercase">Best Value</span>}
+          {isFeatured && <span className="bg-[#fef1f1] text-brand-4 dark:bg-[#3f2625] text-xs font-bold px-2 py-0.5 rounded-full uppercase">Best Value</span>}
         </div>
-        <p className="text-sm dark:text-white">
+        <p className="text-sm dark:text-gray-300">
           {description}
         </p>
       </div>

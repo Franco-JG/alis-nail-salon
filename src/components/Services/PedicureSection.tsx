@@ -27,7 +27,7 @@ export const PedicureSection = () => {
   return (
     <>
     {/* <!-- Pedicure Section --> */}
-          <section className="scroll-mt-28" id="pedicure">
+          <section className="scroll-mt-28 dark:bg-black" id="pedicure">
             <div className="flex flex-col gap-2 mb-8">
               <h2 className="text-3xl font-bold text-text-main dark:text-white tracking-tight">Pedicure Services</h2>
               <p className="dark:text-white">Relax in our massage chairs while we rejuvenate your feet.</p>

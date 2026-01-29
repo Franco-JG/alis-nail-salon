@@ -1,14 +1,14 @@
 'use client';
-import { HandIcon, FootprintsIcon, BrushIcon, DropletsIcon, PhoneIcon } from "lucide-react";
+import { NavItem } from "@/types";
+import { PhoneIcon } from "lucide-react";
+import Link from "next/link";
 import { useState } from "react";
 
-export const Sidebar = () => {
-  const navItems = [
-    { label: "Manicure", icon: <HandIcon />, href: "#manicure" },
-    { label: "Pedicure", icon: <FootprintsIcon />, href: "#pedicure" },
-    { label: "Nail Art", icon: <BrushIcon />, href: "#nail-art" },
-    { label: "Treatments", icon: <DropletsIcon />, href: "#treatments" }
-  ];
+interface Props {
+  navItems: NavItem[]
+}
+
+export const Sidebar = ( {navItems}: Props) => {
 
   const [nav, setNav] = useState(navItems[0].label);
 
@@ -23,7 +23,7 @@ export const Sidebar = () => {
           </div>
           <nav className="flex flex-col gap-2">
             {navItems.map(({ label, icon, href }) => (
-              <a key={label} className={`
+              <Link key={label} className={`
                 ${nav === label ? 'bg-brand-4 text-white cursor-default' : 'hover:bg-brand-4/10 text-black'}
                 group flex items-center gap-3 px-4 py-3 rounded-3xl dark:text-white transition-colors
                 `} href={href} onClick={() => {
@@ -33,11 +33,11 @@ export const Sidebar = () => {
                 }}>
                 {icon}
                 <span className={`text-sm ${nav === label ? 'font-bold' : ''}`}>{label}</span>
-              </a>
+              </Link>
             ))}
           </nav>
-          <div className="pt-6 border-t border-white dark:border-brand-dark-1">
-            <div className="bg-primary/10 p-4 rounded-xl">
+          <div className="pt-6 border-t border-gray-300 dark:border-brand-dark-1">
+            <div className="bg-brand-4/5 p-4 rounded-xl">
               <p className="text-xs font-semibold uppercase tracking-wider mb-2 dark:text-white">Need Help?</p>
               <p className="text-sm mb-3 dark:text-white">Call us for a consultation regarding specific designs.</p>
               <a className="flex items-center gap-2 text-sm font-bold dark:text-white" href="tel:+52 (999) 257-7454">
