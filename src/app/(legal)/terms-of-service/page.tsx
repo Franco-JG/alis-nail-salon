@@ -79,7 +79,7 @@ export default function TermsOfService() {
                 </a>
               ))}
               <div className="mt-6 pt-6 border-t border-brand-4/20 dark:border-brand-dark-2">
-                <a className="text-sm font-bold text-brand-4 hover:underline inline-flex items-center gap-1" href="mailto:support@alis.com">
+                <a className="text-sm font-bold text-brand-4 hover:underline inline-flex items-center gap-1" href="mailto:jefterfranco@outlook.com">
                   Contact Support <ChevronRight className="size-3" />
                 </a>
               </div>
