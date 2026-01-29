@@ -1,6 +1,7 @@
 import { ArrowRightIcon } from "lucide-react";
 import { ManicureItem } from '@/components'
 import Link from "next/link";
+import Image from "next/image";
 
 export const ManicureSection = () => {
 
@@ -54,7 +55,11 @@ export const ManicureSection = () => {
 
       {/* <!-- Visual Interlude 1 --> */}
       <div className="w-full h-64 md:h-80 rounded-2xl overflow-hidden relative group antialiased">
-        <div className="absolute inset-0 group-hover:scale-110 transition-transform duration-700 bg-cover bg-center bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDuCvu2BSXnE9bCVAs4_B_4GCXV8GF-dKoVcmb-g8lRsxrDnUsjhlWiwqdZ3L-JTo7xQFOo8gJ8hxJ0wSpkg6JCLB31qnmIh9mOHG4ZfIYdsvUgGEjlNLemjc-jZZECjvPYwHU70b_-p4-AD0VE9HtvLqaqYfVjj4DBGQk-3q839KkSsadqlgkq3OblGnO51B0x2IukXYr1Otxn111znwPxxPsSnh8GrOO6C3F_pjdrRpWDC53WbwUSE5MKKdG59pZRXK3aLsXAc-E')]"></div>
+        <Image 
+          alt="Manicure visual interlude"
+          src="/services-hero-2.webp"
+          fill={true}
+          className="object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-700 bg-cover bg-center"/>
         <div className="absolute inset-0 dark:bg-linear-to-b from-black/50 to-black/90"></div>
       </div>
     </>

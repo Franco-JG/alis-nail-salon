@@ -70,9 +70,8 @@ export const HeroComponent = () => {
                                 className="w-full h-full object-cover bg-no-repeat group-hover:scale-105 transition-transform duration-700 ease-out brightness-95"
                                 src={'/hero-hands.png'}
                                 alt="Close up of elegant female hands with soft pink manicure holding a delicate white flower"
-                                width={100}
-                                height={100}
-                                quality={90}
+                                width={500}
+                                height={500}
                                 priority
                             />
                         </div>
