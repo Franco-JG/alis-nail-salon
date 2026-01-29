@@ -106,7 +106,7 @@ export const Navbar = () => {
       </div>
 
       {/* Dark mode button */}
-      <button
+      {/* <button
         className="z-10 cursor-pointer fixed -bottom-4 right-4 text-sm font-medium
           bg-black text-white px-4 py-2 rounded-full
           dark:bg-white dark:text-black
@@ -116,7 +116,7 @@ export const Navbar = () => {
         }
       >
         Switch dark
-      </button>
+      </button> */}
     </nav>
   );
 };
